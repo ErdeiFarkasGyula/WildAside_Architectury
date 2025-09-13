@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "wildaside",
+  "version": "${version}",
+  "name": "Wild Aside",
+  "description": "Wild Aside!",
+  "authors": ["Erdei Farkas Gyula"],
+  "contact": {
+    "homepage": "https://linktr.ee/erdeifarkasgyula"  },
+  "license": "MIT",
+  "icon": "assets/wildaside/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.farkas.wildaside.fabric.WildAsideFabric"
+    ],
+    "client": [
+      "net.farkas.wildaside.fabric.client.WildAsideFabricClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+    ,"architectury": ">=13.0.8"
+    ,"fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}
